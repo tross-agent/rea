@@ -8,6 +8,8 @@ import subprocess
 import sys
 import tempfile
 
+import utils.transport
+import utils.session
 ROOT = Path(__file__).resolve().parents[3]
 JAVA = Path(os.environ['JAVA_HOME']) / 'bin'
 GSON = os.environ['GSON_JAR']
